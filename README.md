@@ -1,0 +1,56 @@
+<h1 align="center">Hi, I'm V O I D 👋</h1>
+
+<p align="center">
+  <b>Full Stack &amp; Blockchain Engineer</b> · IoT
+</p>
+
+<p align="center">
+  Building dApps, scalable backends and connected devices.
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,solidity,js,py,php,nextjs,vue,arduino&theme=dark" alt="Rust, Solidity, JavaScript, Python, PHP, Next.js, Vue, Arduino" />
+</p>
+
+---
+
+### ⛓️ What I do
+
+- **Web3 development**: smart contracts, DeFi integrations, dApps and on-chain tooling across EVM and non-EVM chains
+- **Backend development**: scalable APIs, real-time services, data pipelines and system integrations
+- **IoT development**: microcontroller firmware, sensor monitoring and device-to-cloud dashboards
+- **Full-stack delivery**: from architecture and database design to frontend, deployment and maintenance
+
+### 🧰 Tech stack
+
+| Area | Tools |
+|---|---|
+| Languages | Rust · Solidity · JavaScript / TypeScript · Python · PHP |
+| Web3 | EVM · Foundry · Hardhat · ethers.js / viem · Solana |
+| Backend | Laravel · Node.js · FastAPI · PostgreSQL · MySQL · REST · WebSocket |
+| Frontend | Next.js · Vue · Tailwind CSS |
+| IoT | ESP32 / ESP8266 · Arduino · MQTT · Modbus |
+| Infra | Linux · Docker · Nginx · CI/CD |
+
+---
+
+### 🚀 Featured projects
+
+| Project | Description |
+|---|---|
+| [amm-math](https://github.com/0x1312F59/amm-math) | Exact offline swap math for Uniswap V2/V3 in Rust, verified against on-chain quoters |
+| [tx-sim](https://github.com/0x1312F59/tx-sim) | Local Ethereum transaction simulator on revm: call traces, revert reasons and balance changes, verified against mainnet receipts |
+| [limit-orders](https://github.com/0x1312F59/limit-orders) | Gasless EIP-712 limit orders in Solidity with capital-free fills, tested with fuzz, invariant and mainnet fork tests |
+| [streak-staking](https://github.com/0x1312F59/streak-staking) | Staking that rewards weekly consistency with streak multipliers: Solidity, TypeScript indexer and a Next.js app, runnable locally with a time machine |
+| [stablepay-gateway](https://github.com/0x1312F59/stablepay-gateway) | Self-hosted, non-custodial stablecoin payment gateway: per-invoice deposit addresses, reorg-safe chain watcher and signed webhooks, built with Laravel, Vue and Solidity |
+| [edge-vibration-monitor](https://github.com/0x1312F59/edge-vibration-monitor) | Predictive maintenance on an ESP32: on-device FFT vibration analysis with a learned baseline, MQTT and Grafana |
+
+---
+
+### 🤝 Let's connect
+
+<p>
+  <a href="https://t.me/u0x1312F59"><img src="https://img.shields.io/badge/Telegram-@u0x1312F59-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
+
+Open to collaborations on Web3, backend and IoT projects.
