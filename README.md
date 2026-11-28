@@ -43,6 +43,7 @@
 | [limit-orders](https://github.com/0x1312F59/limit-orders) | Gasless EIP-712 limit orders in Solidity with capital-free fills, tested with fuzz, invariant and mainnet fork tests |
 | [streak-staking](https://github.com/0x1312F59/streak-staking) | Staking that rewards weekly consistency with streak multipliers: Solidity, TypeScript indexer and a Next.js app, runnable locally with a time machine |
 | [stablepay-gateway](https://github.com/0x1312F59/stablepay-gateway) | Self-hosted, non-custodial stablecoin payment gateway: per-invoice deposit addresses, reorg-safe chain watcher and signed webhooks, built with Laravel, Vue and Solidity |
+| [holder-lottery](https://github.com/0x1312F59/holder-lottery) | Weekly prize draw for token holders: snapshot-based tickets, a provably fair hash-chain + block-hash draw verifiable in the browser, built with Solidity, Laravel and an arcade-style Vue app |
 | [edge-vibration-monitor](https://github.com/0x1312F59/edge-vibration-monitor) | Predictive maintenance on an ESP32: on-device FFT vibration analysis with a learned baseline, MQTT and Grafana |
 
 ---
