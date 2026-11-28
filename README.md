@@ -53,6 +53,7 @@
 
 <p>
   <a href="https://t.me/u0x1312F59"><img src="https://img.shields.io/badge/Telegram-@u0x1312F59-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:0x1312f59@gmail.com"><img src="https://img.shields.io/badge/Email-0x1312f59%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 Open to collaborations on Web3, backend and IoT projects.
