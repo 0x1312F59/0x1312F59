@@ -26,7 +26,7 @@
 | Area | Tools |
 |---|---|
 | Languages | Rust · Solidity · JavaScript / TypeScript · Python · PHP |
-| Web3 | EVM · Foundry · Hardhat · ethers.js / viem · Solana |
+| Web3 | EVM · Foundry · Hardhat · ethers.js / viem · Solana · Anchor |
 | Backend | Laravel · Node.js · FastAPI · PostgreSQL · MySQL · REST · WebSocket |
 | Frontend | Next.js · Vue · Tailwind CSS |
 | IoT | ESP32 / ESP8266 · Arduino · MQTT · Modbus |
@@ -44,6 +44,7 @@
 | [streak-staking](https://github.com/0x1312F59/streak-staking) | Staking that rewards weekly consistency with streak multipliers: Solidity, TypeScript indexer and a Next.js app, runnable locally with a time machine |
 | [stablepay-gateway](https://github.com/0x1312F59/stablepay-gateway) | Self-hosted, non-custodial stablecoin payment gateway: per-invoice deposit addresses, reorg-safe chain watcher and signed webhooks, built with Laravel, Vue and Solidity |
 | [holder-lottery](https://github.com/0x1312F59/holder-lottery) | Weekly prize draw for token holders: snapshot-based tickets, a provably fair hash-chain + block-hash draw verifiable in the browser, built with Solidity, Laravel and an arcade-style Vue app |
+| [dlmm-vault](https://github.com/0x1312F59/dlmm-vault) | Share-based vault for a Meteora DLMM pool on Solana: pro-rata deposits that need no price, a keeper fenced in by the program, tested on mainnet pool state in LiteSVM, built with Anchor, Rust and Next.js |
 | [edge-vibration-monitor](https://github.com/0x1312F59/edge-vibration-monitor) | Predictive maintenance on an ESP32: on-device FFT vibration analysis with a learned baseline, MQTT and Grafana |
 
 ---
