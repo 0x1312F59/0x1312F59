@@ -45,6 +45,7 @@
 | [stablepay-gateway](https://github.com/0x1312F59/stablepay-gateway) | Self-hosted, non-custodial stablecoin payment gateway: per-invoice deposit addresses, reorg-safe chain watcher and signed webhooks, built with Laravel, Vue and Solidity |
 | [holder-lottery](https://github.com/0x1312F59/holder-lottery) | Weekly prize draw for token holders: snapshot-based tickets, a provably fair hash-chain + block-hash draw verifiable in the browser, built with Solidity, Laravel and an arcade-style Vue app |
 | [dlmm-vault](https://github.com/0x1312F59/dlmm-vault) | Share-based vault for a Meteora DLMM pool on Solana: pro-rata deposits that need no price, a keeper fenced in by the program, tested on mainnet pool state in LiteSVM, built with Anchor, Rust and Next.js |
+| [rust-api-starter](https://github.com/0x1312F59/rust-api-starter) | REST API boilerplate in Rust (Axum): one codebase for PostgreSQL, MySQL, MariaDB, SQLite and MongoDB, Swagger UI generated from the routes, JWT auth with rotating refresh tokens, one test suite run against every backend |
 | [edge-vibration-monitor](https://github.com/0x1312F59/edge-vibration-monitor) | Predictive maintenance on an ESP32: on-device FFT vibration analysis with a learned baseline, MQTT and Grafana |
 
 ---
