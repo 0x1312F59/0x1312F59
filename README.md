@@ -40,6 +40,7 @@
 |---|---|
 | [amm-math](https://github.com/0x1312F59/amm-math) | Exact offline swap math for Uniswap V2/V3 in Rust, verified against on-chain quoters |
 | [tx-sim](https://github.com/0x1312F59/tx-sim) | Local Ethereum transaction simulator on revm: call traces, revert reasons and balance changes, verified against mainnet receipts |
+| [mev-aware-fees](https://github.com/0x1312F59/mev-aware-fees) | Uniswap v4 hook that turns arbitrage priority-fee bids into LP income with an MEV tax and scales the swap fee with volatility; in an on-chain simulation LPs lost 88% less to arbitrage than in a static 0.05% pool |
 | [limit-orders](https://github.com/0x1312F59/limit-orders) | Gasless EIP-712 limit orders in Solidity with capital-free fills, tested with fuzz, invariant and mainnet fork tests |
 | [streak-staking](https://github.com/0x1312F59/streak-staking) | Staking that rewards weekly consistency with streak multipliers: Solidity, TypeScript indexer and a Next.js app, runnable locally with a time machine |
 | [stablepay-gateway](https://github.com/0x1312F59/stablepay-gateway) | Self-hosted, non-custodial stablecoin payment gateway: per-invoice deposit addresses, reorg-safe chain watcher and signed webhooks, built with Laravel, Vue and Solidity |
